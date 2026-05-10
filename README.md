@@ -136,6 +136,7 @@ AI-powered tools for automating email outreach, lead generation, and marketing w
 | [Lemlist](https://www.lemlist.com) | Personalized cold outreach with AI-generated icebreakers, multi-channel sequences, and warmup. | Commercial | [lemlist.com](https://www.lemlist.com) |
 | [Customer.io](https://customer.io) | Automated messaging platform for targeted emails, push notifications, and SMS based on behavior. | Commercial | [customer.io](https://customer.io) |
 | [Resend](https://github.com/resend/resend-node) | Developer-friendly email API built for modern apps with React Email integration. | Open Source | [github.com/resend/resend-node](https://github.com/resend/resend-node) |
+| [NotFair](https://notfair.co) | Hosted Google Ads MCP server that lets Claude and AI agents diagnose campaign performance, recommend optimizations, and execute approved changes via the Google Ads API. | Commercial | [notfair.co](https://notfair.co) |
 
 ## Data Automation
 
