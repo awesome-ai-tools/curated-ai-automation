@@ -199,6 +199,7 @@ AI-powered tools for automating phone calls, voice interactions, and telephony w
 | [Retell AI](https://www.retellai.com) | Build human-like AI voice agents for phone calls with low latency and natural conversation. | Commercial | [retellai.com](https://www.retellai.com) |
 | [Air AI](https://www.air.ai) | Autonomous AI agent that handles full-length 10-40 minute sales and customer service calls. | Commercial | [air.ai](https://www.air.ai) |
 | [Synthflow](https://synthflow.ai) | No-code AI voice agent builder for appointment booking, qualification, and customer support. | Commercial | [synthflow.ai](https://synthflow.ai) |
+| [Hermes](https://www.buildwithhermes.com) | White-label operating platform for AI voice agencies. Deploy branded voice agents with built-in CRM, campaign orchestration, and usage billing in one platform. From $149/mo. | Commercial | [buildwithhermes.com](https://www.buildwithhermes.com) |
 | [Twilio](https://www.twilio.com) | Cloud communications platform with APIs for voice, SMS, video, and WhatsApp automation. | Commercial | [twilio.com](https://www.twilio.com) |
 | [Vocode](https://github.com/vocodedev/vocode-core) | Open-source library for building voice-based LLM agents with real-time conversation support. | Open Source | [github.com/vocodedev/vocode-core](https://github.com/vocodedev/vocode-core) |
 | [Pipecat](https://github.com/pipecat-ai/pipecat) | Open-source framework for building voice and multimodal conversational AI agents. | Open Source | [github.com/pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) |
