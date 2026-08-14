@@ -85,6 +85,7 @@ Platforms built with AI at the core, using LLMs and agents to power automation.
 | [AutoGen](https://github.com/microsoft/autogen) | Microsoft's framework for building multi-agent AI applications with conversation patterns. | Open Source | [github.com/microsoft/autogen](https://github.com/microsoft/autogen) |
 | [Dust](https://github.com/dust-tt/dust) | Platform for building and deploying large language model apps with composable blocks. | Open Source | [github.com/dust-tt/dust](https://github.com/dust-tt/dust) |
 | [Superagent](https://github.com/superagent-ai/superagent) | Open-source AI assistant framework with built-in RAG, tools, and memory. | Open Source | [github.com/superagent-ai/superagent](https://github.com/superagent-ai/superagent) |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Open-source, local-first desktop AI workforce coordinated by a Commander through one chat. | Open Source | [github.com/Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) |
 
 ## Chatbot Builders
 
