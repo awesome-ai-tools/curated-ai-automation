@@ -178,6 +178,7 @@ Tools for automating web browser interactions, testing, and scraping.
 | Tool | Description | Type | Link |
 |------|-------------|------|------|
 | [Browser Use](https://github.com/browser-use/browser-use) | AI-powered browser automation that lets LLMs interact with websites through natural language. | Open Source | [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) |
+| [Agent QA](https://vostride.com) | Self-improving QA agent that authors and runs web tests from natural-language scenarios. | Commercial | [vostride.com](https://vostride.com) |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | AI agent that automates browser workflows using LLMs and computer vision, no brittle scripts needed. | Open Source | [github.com/Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) |
 | [Playwright](https://github.com/microsoft/playwright) | Microsoft's cross-browser automation library for end-to-end testing in all modern browsers. | Open Source | [github.com/microsoft/playwright](https://github.com/microsoft/playwright) |
 | [Puppeteer](https://github.com/puppeteer/puppeteer) | Google's Node.js library for controlling Chrome/Chromium via DevTools Protocol. | Open Source | [github.com/puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) |
