@@ -85,6 +85,7 @@ Platforms built with AI at the core, using LLMs and agents to power automation.
 | [AutoGen](https://github.com/microsoft/autogen) | Microsoft's framework for building multi-agent AI applications with conversation patterns. | Open Source | [github.com/microsoft/autogen](https://github.com/microsoft/autogen) |
 | [Dust](https://github.com/dust-tt/dust) | Platform for building and deploying large language model apps with composable blocks. | Open Source | [github.com/dust-tt/dust](https://github.com/dust-tt/dust) |
 | [Superagent](https://github.com/superagent-ai/superagent) | Open-source AI assistant framework with built-in RAG, tools, and memory. | Open Source | [github.com/superagent-ai/superagent](https://github.com/superagent-ai/superagent) |
+| [Momentum AI Managed Agents](https://agents.needmomentum.com) | Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflows with human oversight. | Commercial | [agents.needmomentum.com](https://agents.needmomentum.com) |
 
 ## Chatbot Builders
 
