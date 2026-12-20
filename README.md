@@ -203,6 +203,7 @@ AI-powered tools for automating phone calls, voice interactions, and telephony w
 | [Vocode](https://github.com/vocodedev/vocode-core) | Open-source library for building voice-based LLM agents with real-time conversation support. | Open Source | [github.com/vocodedev/vocode-core](https://github.com/vocodedev/vocode-core) |
 | [Pipecat](https://github.com/pipecat-ai/pipecat) | Open-source framework for building voice and multimodal conversational AI agents. | Open Source | [github.com/pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) |
 | [Bolna](https://github.com/bolna-ai/bolna) | Open-source platform for building production-ready AI voice agents with telephony integration. | Open Source | [github.com/bolna-ai/bolna](https://github.com/bolna-ai/bolna) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | Productivity | [remyndai.com](https://remyndai.com) |
 
 ---
 
