@@ -130,6 +130,7 @@ AI-powered tools for automating email outreach, lead generation, and marketing w
 | [Smartlead](https://www.smartlead.ai) | Cold email outreach tool with AI warmup, multi-channel sequences, and unified inbox. | Commercial | [smartlead.ai](https://www.smartlead.ai) |
 | [Clay](https://www.clay.com) | AI-powered data enrichment and personalized outreach platform with 75+ data providers. | Commercial | [clay.com](https://www.clay.com) |
 | [Apollo.io](https://www.apollo.io) | Sales intelligence and engagement platform with AI-assisted email sequences and prospecting. | Commercial | [apollo.io](https://www.apollo.io) |
+| [Autotouch AI](https://www.autotouch.ai) | AI-first B2B sales engagement platform with Research Tables, 5-provider contact enrichment, multichannel email/LinkedIn/parallel dialer sequences, human-in-the-loop approval before outreach goes out, 2-way Attio/HubSpot sync, and Connected Apps MCP. | Commercial | [autotouch.ai](https://www.autotouch.ai) |
 | [Mailchimp](https://mailchimp.com) | All-in-one marketing platform with AI-powered content optimization and send-time prediction. | Commercial | [mailchimp.com](https://mailchimp.com) |
 | [ActiveCampaign](https://www.activecampaign.com) | Marketing automation with AI predictive sending, content generation, and CRM integration. | Commercial | [activecampaign.com](https://www.activecampaign.com) |
 | [Brevo](https://www.brevo.com) | Marketing platform (formerly Sendinblue) with AI subject line optimization and smart sending. | Commercial | [brevo.com](https://www.brevo.com) |
